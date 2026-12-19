@@ -36,7 +36,7 @@ BOOM = r"""
 """
 
 
-@Gooey(monospace_display=True)
+@Gooey(terminal_font_family='Courier New')
 def main():
     my_cool_parser = GooeyParser(description='This Demo will raise an error!')
     my_cool_parser.add_argument(
