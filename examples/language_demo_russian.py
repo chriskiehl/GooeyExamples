@@ -8,7 +8,7 @@ Created on Dec 21, 2013
 
 from gooey import Gooey
 from gooey import GooeyParser
-import message
+from message import display_message
 
 
 @Gooey(language='russian', program_name=u'Пример программы')
@@ -28,6 +28,7 @@ def arbitrary_function():
         'bar',
         metavar=u"Несколько файлов Сохранить",
         help=file_help_msg,
+        nargs='+',
         widget="MultiFileChooser")
 
     my_cool_parser.add_argument(
@@ -48,7 +49,7 @@ def arbitrary_function():
 
 
 def main(args):
-    message()
+    display_message()
 
 
 def here_is_more():
