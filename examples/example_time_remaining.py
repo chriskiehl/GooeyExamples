@@ -32,7 +32,7 @@ def compute_range(length):
         import time
         from random import randint
         time.sleep(randint(1,3))
-        print(f"progress: {i}/{length}")
+        print(f"progress: {i + 1}/{length}")
 
 if __name__ == '__main__':
     conf = parse_args()
