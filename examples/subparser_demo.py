@@ -2,8 +2,6 @@
 Example program to demonstrate Gooey's presentation of subparsers
 """
 
-import argparse
-
 from gooey import Gooey, GooeyParser
 from message import display_message
 
@@ -30,7 +28,7 @@ def main():
                              help='Specify the User-Agent string ')
     curl_parser.add_argument('--cookie',
                              help='Pass the data to the HTTP server as a cookie')
-    curl_parser.add_argument('--dump-header', type=argparse.FileType(),
+    curl_parser.add_argument('--dump-header', widget='FileSaver',
                              help='Write the protocol headers to the specified file')
     curl_parser.add_argument('--progress-bar', action="store_true",
                              help='Make curl display progress as a simple progress bar')
@@ -55,15 +53,14 @@ def main():
                               help='simulated user is delayed for a random number of seconds between one and NUM',
                               type=int)
     siege_parser.add_argument('--message',
-                              help='mark the log file with a separator',
-                              type=int)
+                              help='mark the log file with a separator')
 
     # ########################################################
     ffmpeg_parser = subs.add_parser(
         'ffmpeg', help='A complete, cross-platform solution to record, convert and stream audio and video')
     ffmpeg_parser.add_argument('Output',
                                help='Pull down headers from the server and display HTTP transaction',
-                               widget='FileSaver', type=argparse.FileType())
+                               widget='FileSaver')
     ffmpeg_parser.add_argument('--bitrate',
                                help='set the video bitrate in kbit/s (default = 200 kb/s)',
                                type=str)
