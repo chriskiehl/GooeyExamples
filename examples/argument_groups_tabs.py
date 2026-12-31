@@ -2,15 +2,12 @@
 Example program to show how to place multiple argument groups as tabs
 """
 
-import argparse
-
 from gooey import Gooey, GooeyParser
 from message import display_message
 
 
 @Gooey(program_name='Argument Groups Demo',
-       tabbed_groups=True,
-       navigation='Tabbed')
+       tabbed_groups=True)
 def main():
     settings_msg = 'Example program to show how to place multiple argument groups as tabs'
     parser = GooeyParser(description=settings_msg)
