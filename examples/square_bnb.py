@@ -57,11 +57,11 @@ def version8():
     pricing.add_argument(
         '--min-price',
         help='Minimum Price',
-        gooey_options={'show_help': False, 'label_color': '#2e2424'})
+        gooey_options={'show_help': False})
     pricing.add_argument(
         '--max-price',
         help='Maximum Price',
-        gooey_options={'show_help': False, 'label_color': '#2e2424'})
+        gooey_options={'show_help': False})
 
     # FILTERS
     filters = parser.add_argument_group('Popular Filters', gooey_options={
