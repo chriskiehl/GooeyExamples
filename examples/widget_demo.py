@@ -1,4 +1,4 @@
-'''
+r'''
 @author: Chris
 Created on Dec 21, 2013
  __          __  _
@@ -43,12 +43,12 @@ def main():
     my_cool_parser.add_argument(
         "FileSaver", help=file_help_msg, widget="FileSaver")
     my_cool_parser.add_argument(
-        "MultiFileChooser", nargs='*', help=file_help_msg, widget="MultiFileChooser")
+        "MultiFileChooser", nargs='+', help=file_help_msg, widget="MultiFileChooser")
     my_cool_parser.add_argument("directory", help="Directory to store output")
 
     my_cool_parser.add_argument('-d', '--duration', default=2,
                                 type=int, help='Duration (in seconds) of the program output')
-    my_cool_parser.add_argument('-s', '--cron-schedule', type=int,
+    my_cool_parser.add_argument('-s', '--cron-schedule',
                                 help='datetime when the cron should begin', widget='DateChooser')
     my_cool_parser.add_argument('--cron-time', 
                                 help='datetime when the cron should begin', widget="TimeChooser")
