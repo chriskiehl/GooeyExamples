@@ -8,7 +8,7 @@ Created on Dec 21, 2013
 
 from gooey import Gooey
 from gooey import GooeyParser
-import message
+from message import display_message
 
 welcome_message = \
     r'''
@@ -73,7 +73,7 @@ def arbitrary_function():
 
 
 def main(args):
-    message()
+    display_message()
 
 
 def here_is_more():
