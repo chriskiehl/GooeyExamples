@@ -2,8 +2,6 @@
 Example program to show how to place multiple argument groups as tabs
 """
 
-import argparse
-
 from gooey import Gooey, GooeyParser
 from message import display_message
 
