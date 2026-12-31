@@ -33,7 +33,7 @@ def main():
             'search_strategy': {
                 'type': 'PrefixFilter',
                 'choice_tokenizer': PrefixTokenizers.WORDS,
-                'input_tokenizer': PrefixTokenizers.REGEX('\s'),
+                'input_tokenizer': PrefixTokenizers.REGEX(r'\s'),
                 'ignore_case': True,
                 'operator': 'AND',
                 'index_suffix': False  # set to True to enable substring searching!
